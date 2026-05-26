@@ -1,0 +1,190 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+#main{
+    width:100%;
+    height:100%;
+}
+
+/* =========================
+   TOP SECTION
+========================= */
+
+#top{
+    width:100%;
+    height:60%;
+
+    background-image:url("https://images.unsplash.com/photo-1778984136296-00ccc5eb2092?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDJ8N0lQdDhzYWUtbkl8fGVufDB8fHx8fA%3D%3D");
+
+    background-size:cover;
+    background-position:center;
+}
+
+/* OVERLAY */
+
+#overlay{
+    width:100%;
+    height:100%;
+
+    background-color:rgba(0,0,0,0.35);
+    position:relative;
+}
+
+/* TEXT AREA */
+
+#text{
+    position:absolute;
+    bottom:20%;
+    width:100%;
+
+    padding:0 10vw;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    color:white;
+}
+
+#text h1{
+    font-size:6vw;
+    font-weight:500;
+}
+
+/* RIGHT TEXT */
+
+#text-right{
+    width:60%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+#text-right p{
+    width:40%;
+    font-size:12px;
+    line-height:18px;
+}
+
+/* ICONS */
+
+#icons{
+    display:flex;
+    gap:15px;
+}
+
+#icons i{
+    font-size:22px;
+    cursor:pointer;
+    transition:3s;
+}
+
+#icons i:hover{
+    transform:scale(1.2);
+}
+
+/* =========================
+   BOTTOM SECTION
+========================= */
+
+#bottom{
+    width:100%;
+    height:40%;
+
+    display:flex;
+}
+
+#bone{
+    width:25%;
+    height:100%;
+
+    background-color:#f1c40f;
+    padding:30px;
+}
+
+#bone h3{
+    font-size:24px;
+}
+
+#btwo{
+    width:25%;
+    height:100%;
+
+    background-image:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800");
+    background-size:cover;
+    background-position:center;
+}
+
+#bthree{
+    width:25%;
+    height:100%;
+
+    background-image:url("https://images.unsplash.com/photo-1493246318656-5bfd4cfb29b8?w=800");
+    background-size:cover;
+    background-position:center;
+}
+
+#bfour{
+    width:25%;
+    height:100%;
+
+    background-image:url("https://images.unsplash.com/photo-1517841905240-472988babdf9?w=800");
+    background-size:cover;
+    background-position:center;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width: 768px){
+
+    #top{
+        height:70%;
+    }
+
+    #bottom{
+        flex-direction:column;
+        height:30%;
+    }
+
+    #bone,
+    #btwo,
+    #bthree,
+    #bfour{
+        width:100%;
+        min-height:150px;
+    }
+
+    #text{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:20px;
+    }
+
+    #text h1{
+        font-size:12vw;
+    }
+
+    #text-right{
+        width:100%;
+        flex-direction:column;
+        align-items:flex-start;
+        gap:20px;
+    }
+
+    #text-right p{
+        width:100%;
+        font-size:14px;
+    }
+}
